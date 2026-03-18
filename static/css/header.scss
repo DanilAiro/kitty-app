@@ -1,0 +1,29 @@
+body {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+}
+
+.header {
+    position: relative;
+    width: 100%;
+    height: 36px;
+    background-color: aqua;
+
+    &__logo {
+        font-family: monospace;
+        font-size: 36px;
+        font-weight: 700;
+        transform: translate(-50%, 0);
+        left: 50%;
+        position: relative;
+        display: inline-block;
+        line-height: 30px;
+        color: -webkit-link;
+
+        &:active {
+            color: -webkit-link;
+        }
+    }
+}

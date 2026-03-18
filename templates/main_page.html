@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <title>{{.Title}}</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    {{range .CSS}}
+    <link rel="stylesheet" href="{{.}}" />
+    {{end}}
+  </head>
+  <body>
+    {{template "header" .}}
+    <main>
+      <div class="page__component">
+        <a href="/auth/register" class="button sign-up-link">
+          Зарегистрироваться
+        </a>
+      </div>
+    </main>
+    {{template "footer" .}}
+  </body>
+</html>

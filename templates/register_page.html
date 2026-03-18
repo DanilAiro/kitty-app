@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <title>{{.Title}}</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    {{range .CSS}}
+    <link rel="stylesheet" href="{{.}}" />
+    {{end}}
+  </head>
+  <body>
+    {{template "header" .}}
+    <main>
+      <div class="page__component">{{template "form_component" .}}</div>
+    </main>
+    {{template "footer" .}}
+  </body>
+</html>

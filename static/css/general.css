@@ -1,0 +1,22 @@
+.button {
+  width: fit-content;
+  height: fit-content;
+  padding: 20px;
+  display: block;
+  color: black;
+  background-color: beige;
+  outline: 1px solid bisque;
+  text-decoration: none;
+}
+.button:hover {
+  background-color: rgb(93, 93, 82);
+}
+.button:active {
+  transform: scale(0.9);
+}
+
+.page__component {
+  width: 100%;
+  min-height: 200px;
+  align-content: center;
+}
