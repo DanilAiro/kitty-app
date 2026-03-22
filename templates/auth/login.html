@@ -10,11 +10,7 @@
   <body>
     {{template "header" .}}
     <main>
-      <div class="page__component">
-        <a href="/auth/register" class="button sign-up-link">
-          Зарегистрироваться
-        </a>
-      </div>
+      <div class="page__component">{{template "login_form" .}}</div>
     </main>
     {{template "footer" .}}
   </body>

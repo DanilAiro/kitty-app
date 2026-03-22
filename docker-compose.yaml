@@ -8,6 +8,8 @@ services:
     image: "${DOCKER_IMAGE}:latest"
     container_name: ${DOCKER_IMAGE}
     restart: unless-stopped
+    ports:
+      - "80:80"
 
   mongodb:
     image: mongo
